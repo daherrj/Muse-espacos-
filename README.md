@@ -16,4 +16,8 @@ Nada aqui contém valores, endereços, notas ou qualquer dado de quem criou os m
 
 - [`carteira-de-fiis/`](carteira-de-fiis/prompt.md) — controle de carteira de fundos imobiliários brasileiros, com DY, DY on cost e balanceamento por tipo.
 - [`leituras/`](leituras/prompt.md) — estante de livros e quadrinhos, com citações pesquisáveis, notas e progresso em %.
+
+  ![Exemplo do espaço Leituras, com dados fictícios](leituras/exemplo.png)
 - [`pedidos/`](pedidos/prompt.md) — acompanhamento de pedidos a partir dos e-mails das lojas, um card por pedido.
+
+  ![Exemplo do espaço Pedidos, com dados fictícios](pedidos/exemplo.png)
