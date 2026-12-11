@@ -15,6 +15,8 @@ Nada aqui contém valores, endereços, notas ou qualquer dado de quem criou os m
 ## Espaços
 
 - [`carteira-de-fiis/`](carteira-de-fiis/prompt.md) — controle de carteira de fundos imobiliários brasileiros, com DY, DY on cost e balanceamento por tipo.
+
+  ![Exemplo do espaço Carteira de FIIs, com dados fictícios](carteira-de-fiis/exemplo.png)
 - [`leituras/`](leituras/prompt.md) — estante de livros e quadrinhos, com citações pesquisáveis, notas e progresso em %.
 
   ![Exemplo do espaço Leituras, com dados fictícios](leituras/exemplo.png)
